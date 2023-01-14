@@ -19,3 +19,5 @@ Here is my text.
 
 
 Welcome to the writing-samples wiki!
+
+[mail@gmail.com](mailto:ail@gmail.com)
